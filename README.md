@@ -36,3 +36,13 @@ student records are the data currently connected to the backend.
 Copy `.env.example` to `.env`, set a private `DB_PASSWORD`, then run
 `docker compose up --build` from the project root. Open <http://localhost:5173>.
 Docker Compose starts PostgreSQL, the Spring API, and an Nginx-served frontend.
+
+## Deploy the frontend with Vercel
+
+The root `vercel.json` builds the Vite frontend, and `/api/*` is proxied through
+a Vercel function to the Spring Boot student API. Set `BACKEND_API_URL` in the
+Vercel project environment to the public origin of a separately hosted Spring
+Boot backend (for example, `https://api.example.com`, without `/api`). The
+backend must be able to reach its PostgreSQL database. The Vercel API proxy
+returns HTTP 503 until `BACKEND_API_URL` is configured; it does not expose a
+local backend or database to the public internet.

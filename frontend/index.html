@@ -1,22 +1,23 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#f3fbfc">
+    <meta name="theme-color" content="#020506">
     <meta name="description" content="A clear, connected view of your university operations.">
     <title>UniSphere | University Management</title>
     <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body data-theme="dark">
     <!-- From Uiverse.io by dexter-st - https://uiverse.io/dexter-st/bright-lizard-8
     MIT License, Copyright (c) dexter-st -->
     <!-- From Uiverse.io by Lakshay-art - https://uiverse.io/Lakshay-art/curvy-earwig-22
     MIT License, Copyright (c) Lakshay-art (Lakshay Gupta) -->
-    <!-- From Uiverse.io by MikeAndrewDesigner - https://uiverse.io/MikeAndrewDesigner/fuzzy-duck-40
-    MIT License, Copyright (c) MikeAndrewDesigner (Mike Andrew) -->
     <!-- From Uiverse.io by Nawsome - https://uiverse.io/Nawsome/wet-mayfly-23
     MIT License, Copyright (c) Nawsome -->
+    <!-- From Uiverse.io by SelfMadeSystem - https://uiverse.io/SelfMadeSystem/jolly-puma-29
+    MIT License, Copyright (c) SelfMadeSystem (SelfMadeSystem), SelfMadeSystem (SelfMadeSystem) -->
+    <div class="uiverse-jolly-puma-pattern" aria-hidden="true"></div>
     <section class="page-view landing-view" id="home-view" aria-labelledby="home-title">
         <header class="landing-header">
             <a class="brand" href="#home" aria-label="UniSphere home">
@@ -29,6 +30,10 @@
             <nav class="landing-nav" aria-label="Main navigation">
                 <a href="#features">Platform</a>
                 <a href="#login">Sign in</a>
+                <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to light mode" aria-pressed="false">
+                    <span class="theme-toggle__icon" aria-hidden="true">☀</span>
+                    <span class="theme-toggle__label">Light mode</span>
+                </button>
                 <a class="button button--small button--primary" href="#login">Open workspace <span aria-hidden="true">↗</span></a>
             </nav>
         </header>
@@ -55,7 +60,6 @@
                 </div>
 
                 <div class="hero-art" aria-label="Preview of the university management dashboard">
-                    <div class="uiverse-fuzzy-pattern" aria-hidden="true"></div>
                     <canvas class="fluid-canvas" id="fluidCanvas" aria-hidden="true"></canvas>
                     <div class="orbit orbit--one"></div>
                     <div class="orbit orbit--two"></div>
@@ -136,6 +140,10 @@
     </section>
 
     <section class="page-view auth-view" id="login-view" aria-labelledby="login-title" hidden>
+        <button class="theme-toggle auth-theme-toggle" type="button" data-theme-toggle aria-label="Switch to light mode" aria-pressed="false">
+            <span class="theme-toggle__icon" aria-hidden="true">☀</span>
+            <span class="theme-toggle__label">Light mode</span>
+        </button>
         <a class="brand auth-brand" href="#home" aria-label="Back to UniSphere home">
             <span class="brand-mark" aria-hidden="true">U</span>
             <span class="brand-copy"><strong>UniSphere</strong><span>UNIVERSITY MANAGEMENT</span></span>
@@ -194,7 +202,13 @@
                     <h1><span id="dashboardPageTitle">Good morning, team</span> <span aria-hidden="true">✦</span></h1>
                     <p class="dashboard-subtitle" id="dashboardPageSubtitle">A little more clarity for everything happening on campus.</p>
                 </div>
-                <div class="profile-chip"><span class="profile-avatar">UT</span><span><strong>University Team</strong><small>Demo workspace</small></span><span class="profile-chevron" aria-hidden="true">⌄</span></div>
+                <div class="dashboard-header-actions">
+                    <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to light mode" aria-pressed="false">
+                        <span class="theme-toggle__icon" aria-hidden="true">☀</span>
+                        <span class="theme-toggle__label">Light mode</span>
+                    </button>
+                    <div class="profile-chip"><span class="profile-avatar">UT</span><span><strong>University Team</strong><small>Demo workspace</small></span><span class="profile-chevron" aria-hidden="true">⌄</span></div>
+                </div>
             </header>
 
             <section class="dashboard-welcome glass-panel" data-dashboard-overview>

@@ -1,5 +1,6 @@
 const API_URL = "/api/students";
 const DEMO_SESSION_KEY = "unisphere-demo-session";
+const THEME_STORAGE_KEY = "unisphere-theme";
 let students = [];
 let studentRequestPending = false;
 let studentsLoaded = false;
@@ -13,6 +14,33 @@ const loaderCard = loaderOverlay.querySelector(".loader-card");
 const aiLoader = loaderOverlay.querySelector(".ai-loader");
 const hamsterLoader = loaderOverlay.querySelector(".hamster-loader");
 const loaderMessage = document.getElementById("loaderMessage");
+
+function setTheme(theme) {
+    const isLight = theme === "light";
+    document.documentElement.dataset.theme = isLight ? "light" : "dark";
+    document.body.dataset.theme = isLight ? "light" : "dark";
+    document.querySelector('meta[name="theme-color"]').content = isLight ? "#f3fbfc" : "#020506";
+
+    document.querySelectorAll("[data-theme-toggle]").forEach((button) => {
+        button.setAttribute("aria-label", `Switch to ${isLight ? "dark" : "light"} mode`);
+        button.setAttribute("aria-pressed", String(isLight));
+        button.querySelector(".theme-toggle__icon").textContent = isLight ? "☾" : "☀";
+        button.querySelector(".theme-toggle__label").textContent = isLight ? "Dark mode" : "Light mode";
+    });
+}
+
+function initializeThemeToggle() {
+    const savedTheme = localStorage.getItem(THEME_STORAGE_KEY);
+    setTheme(savedTheme === "light" ? "light" : "dark");
+
+    document.querySelectorAll("[data-theme-toggle]").forEach((button) => {
+        button.addEventListener("click", () => {
+            const theme = document.body.dataset.theme === "dark" ? "light" : "dark";
+            localStorage.setItem(THEME_STORAGE_KEY, theme);
+            setTheme(theme);
+        });
+    });
+}
 
 function showLoader(isVisible, variant = "ai", message = "Connecting your campus view") {
     loaderOverlay.hidden = !isVisible;
@@ -487,6 +515,7 @@ document.getElementById("addStudentButton").addEventListener("click", addStudent
 document.getElementById("search").addEventListener("input", searchStudent);
 window.addEventListener("hashchange", renderRoute);
 
+initializeThemeToggle();
 initializePointerInteractions();
 initializeFluidSimulation();
 renderRoute();
