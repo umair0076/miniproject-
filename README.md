@@ -4,7 +4,7 @@ The Spring Boot application serves the frontend and provides the student API.
 
 ## Requirements
 
-- Java 17 or newer
+- Java 25 LTS
 - Maven 3.6.3 or newer
 - MySQL
 - Node.js 18 or newer and npm (for frontend development)
