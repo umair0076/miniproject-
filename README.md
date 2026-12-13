@@ -6,23 +6,33 @@ The Spring Boot application serves the frontend and provides the student API.
 
 - Java 25 LTS
 - Maven 3.6.3 or newer
-- MySQL
+- PostgreSQL 18 (or a compatible PostgreSQL release)
 - Node.js 18 or newer and npm (for frontend development)
 
 ## Run locally
 
-1. Create the database by running `backend/database.sql` in MySQL.
-2. Set `DB_USERNAME` and `DB_PASSWORD` for your MySQL account. Optionally set
-   `DB_URL` if the database is not at `jdbc:mysql://localhost:3306/university_db`.
-3. In one terminal, run `mvn spring-boot:run` from `backend`.
-4. In another terminal, run `npm install` and `npm run dev` from `frontend`.
-5. Open <http://localhost:5173>.
+1. Install PostgreSQL and create the `university_db` database, for example with
+   `createdb -U postgres university_db`.
+2. Set `DB_USERNAME` and `DB_PASSWORD` for your PostgreSQL account. Optionally
+   set `DB_URL` if PostgreSQL is not at
+   `jdbc:postgresql://localhost:5432/university_db`. The schema is maintained by
+   Spring Data JPA; `backend/database.sql` is also available for manual setup.
+3. Run `mvn -f backend/pom.xml spring-boot:run` from the project root.
+4. Open <http://localhost:8080> for the locally hosted application and API.
 
-The Vite development server proxies `/api` requests to Spring Boot at port 8080.
+For frontend hot reload, run `npm install` and `npm run dev` from `frontend`,
+then open <http://localhost:5173>. The Vite server proxies `/api` to Spring Boot
+at port 8080. A plain static file server cannot proxy API requests.
 The API supports listing, adding, and deleting students.
+The landing page links to a demo sign-in and the student dashboard. Demo access
+accepts any valid email and non-empty password in this browser session; it is
+for preview only and does not provide real authentication.
+The dashboard sidebar opens separate Overview, Students, Courses, Faculty, and
+Attendance views. Courses, faculty, and attendance figures are illustrative;
+student records are the data currently connected to the backend.
 
 ## Run with Docker
 
-Copy `.env.example` to `.env`, set a private `DB_ROOT_PASSWORD`, then run
+Copy `.env.example` to `.env`, set a private `DB_PASSWORD`, then run
 `docker compose up --build` from the project root. Open <http://localhost:5173>.
-Docker Compose starts MySQL, the Spring API, and an Nginx-served frontend.
+Docker Compose starts PostgreSQL, the Spring API, and an Nginx-served frontend.

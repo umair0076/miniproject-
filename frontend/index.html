@@ -1,101 +1,342 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>University Management System</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="theme-color" content="#f3fbfc">
+    <meta name="description" content="A clear, connected view of your university operations.">
+    <title>UniSphere | University Management</title>
+    <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-
-    <div class="sidebar">
-        <h2>University</h2>
-        <p class="logo">Management System</p>
-
-        <a href="#">Dashboard</a>
-        <a href="#students">Students</a>
-        <a href="#courses">Courses</a>
-        <a href="#teachers">Teachers</a>
-        <a href="#attendance">Attendance</a>
-        <a href="#fees">Fees</a>
-        <a href="#contact">Contact</a>
-    </div>
-
-    <main class="main">
-        <header>
-            <h1>University Dashboard</h1>
-            <p>Welcome to University Management System</p>
+    <!-- From Uiverse.io by dexter-st - https://uiverse.io/dexter-st/bright-lizard-8
+    MIT License, Copyright (c) dexter-st -->
+    <!-- From Uiverse.io by Lakshay-art - https://uiverse.io/Lakshay-art/curvy-earwig-22
+    MIT License, Copyright (c) Lakshay-art (Lakshay Gupta) -->
+    <!-- From Uiverse.io by MikeAndrewDesigner - https://uiverse.io/MikeAndrewDesigner/fuzzy-duck-40
+    MIT License, Copyright (c) MikeAndrewDesigner (Mike Andrew) -->
+    <!-- From Uiverse.io by Nawsome - https://uiverse.io/Nawsome/wet-mayfly-23
+    MIT License, Copyright (c) Nawsome -->
+    <section class="page-view landing-view" id="home-view" aria-labelledby="home-title">
+        <header class="landing-header">
+            <a class="brand" href="#home" aria-label="UniSphere home">
+                <span class="brand-mark" aria-hidden="true">U</span>
+                <span class="brand-copy">
+                    <strong>UniSphere</strong>
+                    <span>UNIVERSITY MANAGEMENT</span>
+                </span>
+            </a>
+            <nav class="landing-nav" aria-label="Main navigation">
+                <a href="#features">Platform</a>
+                <a href="#login">Sign in</a>
+                <a class="button button--small button--primary" href="#login">Open workspace <span aria-hidden="true">↗</span></a>
+            </nav>
         </header>
 
-        <section class="cards">
-            <div class="card">
-                <h3>Total Students</h3>
-                <h2 id="studentCount">0</h2>
+        <main>
+            <section class="hero-section">
+                <div class="hero-copy">
+                    <p class="eyebrow"><span class="eyebrow-dot"></span> A clearer way to run campus</p>
+                    <h1 id="home-title">One campus.<br><span>Every detail in view.</span></h1>
+                    <p class="hero-description">
+                        Bring student records and campus operations into one calm, connected workspace.
+                        Spend less time searching and more time helping people move forward.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="button button--primary" href="#login">Explore the workspace <span aria-hidden="true">→</span></a>
+                        <a class="text-link" href="#features">See what’s inside <span aria-hidden="true">↓</span></a>
+                    </div>
+                    <div class="hero-proof">
+                        <div class="avatar-stack" aria-hidden="true">
+                            <span>AM</span><span>RS</span><span>JK</span><span>+</span>
+                        </div>
+                        <p><strong>Made for the people behind campus.</strong><br>One thoughtful view for your whole team.</p>
+                    </div>
+                </div>
+
+                <div class="hero-art" aria-label="Preview of the university management dashboard">
+                    <div class="uiverse-fuzzy-pattern" aria-hidden="true"></div>
+                    <canvas class="fluid-canvas" id="fluidCanvas" aria-hidden="true"></canvas>
+                    <div class="orbit orbit--one"></div>
+                    <div class="orbit orbit--two"></div>
+                    <div class="preview-card glass-panel">
+                        <div class="preview-topline">
+                            <span class="preview-kicker">CAMPUS OVERVIEW</span>
+                            <span class="live-status"><span></span> DEMO PREVIEW</span>
+                        </div>
+                        <div class="preview-heading">
+                            <div>
+                                <span class="muted-label">Good morning, team</span>
+                                <h2>Your campus, at a glance.</h2>
+                            </div>
+                            <span class="preview-date">MON<br><strong>14</strong></span>
+                        </div>
+                        <div class="preview-metrics">
+                            <div class="preview-metric preview-metric--blue">
+                                <span class="metric-icon" aria-hidden="true">↗</span>
+                                <span class="muted-label">STUDENTS</span>
+                                <strong>2,480</strong>
+                                <small>Across every department</small>
+                            </div>
+                            <div class="preview-metric preview-metric--red">
+                                <span class="metric-icon" aria-hidden="true">✦</span>
+                                <span class="muted-label">ON CAMPUS</span>
+                                <strong>1,936</strong>
+                                <small>Checked in today</small>
+                            </div>
+                        </div>
+                        <div class="preview-activity">
+                            <div class="activity-heading"><strong>Recent activity</strong><span>View all <span aria-hidden="true">↗</span></span></div>
+                            <div class="activity-row">
+                                <span class="activity-avatar activity-avatar--blue">AS</span>
+                                <span><strong>Student record updated</strong><small>Admissions · Just now</small></span>
+                                <span class="activity-indicator"></span>
+                            </div>
+                            <div class="activity-row">
+                                <span class="activity-avatar activity-avatar--red">MK</span>
+                                <span><strong>New course published</strong><small>Academics · 12 min ago</small></span>
+                                <span class="activity-indicator activity-indicator--soft"></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="floating-note glass-panel"><span class="note-sparkle">✦</span><span><strong>Everything connected.</strong><small>People, records, progress.</small></span></div>
+                    <div class="hero-glow hero-glow--blue"></div>
+                    <div class="hero-glow hero-glow--red"></div>
+                </div>
+            </section>
+
+            <section class="feature-section" id="features" aria-labelledby="features-title">
+                <div class="section-heading">
+                    <p class="eyebrow"><span class="eyebrow-dot"></span> THE CAMPUS, CONNECTED</p>
+                    <h2 id="features-title">Clarity for the work that matters.</h2>
+                </div>
+                <div class="feature-grid">
+                    <article class="feature-card glass-panel">
+                        <span class="feature-number">01</span>
+                        <span class="feature-symbol feature-symbol--blue" aria-hidden="true">◎</span>
+                        <h3>Student records</h3>
+                        <p>Find the right details quickly and keep student information easy to manage.</p>
+                    </article>
+                    <article class="feature-card glass-panel">
+                        <span class="feature-number">02</span>
+                        <span class="feature-symbol feature-symbol--red" aria-hidden="true">✳</span>
+                        <h3>Campus overview</h3>
+                        <p>See the essential numbers and activity that help your team stay in sync.</p>
+                    </article>
+                    <article class="feature-card glass-panel">
+                        <span class="feature-number">03</span>
+                        <span class="feature-symbol feature-symbol--violet" aria-hidden="true">↗</span>
+                        <h3>Simple workflows</h3>
+                        <p>Keep common tasks close at hand with a dashboard built for everyday work.</p>
+                    </article>
+                </div>
+            </section>
+        </main>
+        <footer class="landing-footer"><span>UniSphere · University Management</span><span>Designed for a more connected campus.</span></footer>
+    </section>
+
+    <section class="page-view auth-view" id="login-view" aria-labelledby="login-title" hidden>
+        <a class="brand auth-brand" href="#home" aria-label="Back to UniSphere home">
+            <span class="brand-mark" aria-hidden="true">U</span>
+            <span class="brand-copy"><strong>UniSphere</strong><span>UNIVERSITY MANAGEMENT</span></span>
+        </a>
+        <div class="auth-layout">
+            <div class="auth-message">
+                <p class="eyebrow"><span class="eyebrow-dot"></span> YOUR CAMPUS, IN FOCUS</p>
+                <h1>Welcome back<br>to your <span>workspace.</span></h1>
+                <p>Pick up where your campus team left off. This demo sign-in opens a local preview of the dashboard.</p>
+                <div class="auth-assurance"><span aria-hidden="true">✦</span><span><strong>A focused view of campus life</strong><small>Students, courses, and the details in between.</small></span></div>
             </div>
+            <form class="auth-card glass-panel" id="loginForm">
+                <div class="auth-card-heading">
+                    <span class="auth-icon" aria-hidden="true">↗</span>
+                    <p class="eyebrow">DEMO ACCESS</p>
+                    <h2 id="login-title">Sign in</h2>
+                    <p>Use any email and password to enter the local demo.</p>
+                </div>
+                <label class="field-label" for="loginEmail">Email address</label>
+                <input class="auth-input" id="loginEmail" name="email" type="email" placeholder="you@university.edu" autocomplete="email" required>
+                <label class="field-label" for="loginPassword">Password</label>
+                <input class="auth-input" id="loginPassword" name="password" type="password" placeholder="Enter any password" autocomplete="current-password" required>
+                <button class="button button--primary auth-submit" type="submit">Continue to dashboard <span aria-hidden="true">→</span></button>
+                <p class="demo-disclaimer">Demo only. This page does not authenticate or store your credentials.</p>
+                <a class="auth-back" href="#home">← Back to the overview</a>
+            </form>
+        </div>
+        <div class="auth-orb auth-orb--blue"></div>
+        <div class="auth-orb auth-orb--red"></div>
+    </section>
 
-            <div class="card">
-                <h3>Total Teachers</h3>
-                <h2>80</h2>
+    <section class="page-view dashboard-view" id="dashboard-view" aria-label="University dashboard" hidden>
+        <aside class="sidebar">
+            <a class="brand sidebar-brand" href="#home" aria-label="UniSphere home">
+                <span class="brand-mark" aria-hidden="true">U</span>
+                <span class="brand-copy"><strong>UniSphere</strong><span>CAMPUS WORKSPACE</span></span>
+            </a>
+            <p class="sidebar-label">WORKSPACE</p>
+            <nav class="sidebar-nav" aria-label="Dashboard navigation">
+                <a class="sidebar-link is-active" href="#dashboard"><span aria-hidden="true">⌂</span> Overview</a>
+                <a class="sidebar-link" href="#dashboard/students"><span aria-hidden="true">◎</span> Students</a>
+                <a class="sidebar-link" href="#dashboard/courses"><span aria-hidden="true">▤</span> Courses</a>
+                <a class="sidebar-link" href="#dashboard/faculty"><span aria-hidden="true">✳</span> Faculty</a>
+                <a class="sidebar-link" href="#dashboard/attendance"><span aria-hidden="true">◷</span> Attendance</a>
+            </nav>
+            <div class="sidebar-bottom">
+                <div class="sidebar-help"><span class="help-icon" aria-hidden="true">?</span><span><strong>Need a hand?</strong><small>Your campus team is here.</small></span></div>
+                <button class="sidebar-signout" id="signOutButton" type="button"><span aria-hidden="true">↗</span> Exit demo</button>
             </div>
+        </aside>
 
-            <div class="card">
-                <h3>Total Courses</h3>
-                <h2>25</h2>
+        <main class="dashboard-main">
+            <header class="dashboard-header">
+                <div>
+                    <p class="eyebrow"><span class="eyebrow-dot"></span> <span id="dashboardPageEyebrow">CAMPUS OVERVIEW</span></p>
+                    <h1><span id="dashboardPageTitle">Good morning, team</span> <span aria-hidden="true">✦</span></h1>
+                    <p class="dashboard-subtitle" id="dashboardPageSubtitle">A little more clarity for everything happening on campus.</p>
+                </div>
+                <div class="profile-chip"><span class="profile-avatar">UT</span><span><strong>University Team</strong><small>Demo workspace</small></span><span class="profile-chevron" aria-hidden="true">⌄</span></div>
+            </header>
+
+            <section class="dashboard-welcome glass-panel" data-dashboard-overview>
+                <div>
+                    <p class="eyebrow">YOUR CAMPUS, CONNECTED</p>
+                    <h2>Make room for<br><span>what matters.</span></h2>
+                    <p>Your people and their progress, brought into one thoughtful view.</p>
+                </div>
+                <div class="welcome-art" aria-hidden="true">
+                    <div class="welcome-ring welcome-ring--outer"></div>
+                    <div class="welcome-ring welcome-ring--inner"></div>
+                    <span class="welcome-star">✦</span><span class="welcome-orbit-dot"></span>
+                    <div class="welcome-label"><span class="welcome-label-dot"></span> IN SYNC <strong>·</strong> ALL DAY</div>
+                </div>
+            </section>
+
+            <section class="stat-grid" aria-label="Campus statistics" data-dashboard-overview>
+                <article class="stat-card glass-panel">
+                    <div class="stat-top"><span class="stat-icon stat-icon--blue" aria-hidden="true">◎</span><span class="stat-change">CAMPUS</span></div>
+                    <p>Total students</p><strong id="studentCount">0</strong><small>Student records in your directory</small>
+                </article>
+                <article class="stat-card glass-panel">
+                    <div class="stat-top"><span class="stat-icon stat-icon--red" aria-hidden="true">✳</span><span class="stat-change">ACADEMIC YEAR</span></div>
+                    <p>Faculty members</p><strong>80</strong><small>Across campus departments</small>
+                </article>
+                <article class="stat-card glass-panel">
+                    <div class="stat-top"><span class="stat-icon stat-icon--violet" aria-hidden="true">▤</span><span class="stat-change">AVAILABLE</span></div>
+                    <p>Active courses</p><strong>25</strong><small>Learning paths this term</small>
+                </article>
+                <article class="stat-card glass-panel">
+                    <div class="stat-top"><span class="stat-icon stat-icon--coral" aria-hidden="true">✦</span><span class="stat-change">CONNECTED</span></div>
+                    <p>Departments</p><strong>10</strong><small>One campus community</small>
+                </article>
+            </section>
+
+            <section class="dashboard-panel glass-panel" id="students" aria-labelledby="students-title">
+                <div class="panel-heading">
+                    <div><p class="eyebrow">DIRECTORY</p><h2 id="students-title">Student management</h2><p class="panel-subtitle">Add, find, and manage student records.</p></div>
+                    <span class="panel-count"><span id="studentCountLabel">0</span> records</span>
+                </div>
+                <div class="student-toolbar">
+                    <div class="student-form" aria-label="Add student">
+                        <label class="visually-hidden" for="name">Student name</label>
+                        <input type="text" id="name" placeholder="Student name">
+                        <label class="visually-hidden" for="roll">Roll number</label>
+                        <input type="text" id="roll" placeholder="Roll number">
+                        <label class="visually-hidden" for="branch">Branch</label>
+                        <input type="text" id="branch" placeholder="Branch">
+                        <button class="button button--primary add-student-button" id="addStudentButton" type="button"><span aria-hidden="true">+</span> Add student</button>
+                    </div>
+                    <div class="search-row">
+                        <span class="search-caption">FIND A STUDENT</span>
+                        <div class="student-search" role="search" aria-label="Search students">
+                            <div class="search-grid" aria-hidden="true"></div>
+                            <div class="search-glow"></div>
+                            <div class="search-dark-border"></div>
+                            <div class="search-dark-border"></div>
+                            <div class="search-dark-border"></div>
+                            <div class="search-white-border"></div>
+                            <div class="search-color-border"></div>
+                            <div class="search-control">
+                                <label class="visually-hidden" for="search">Search students</label>
+                                <input id="search" class="student-search-input" type="search" name="text" placeholder="Search students..." autocomplete="off">
+                                <span class="search-input-mask" aria-hidden="true"></span>
+                                <span class="search-pink-mask" aria-hidden="true"></span>
+                                <span class="search-icon" aria-hidden="true">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                        <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"></circle>
+                                        <path d="m16 16 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+                                    </svg>
+                                </span>
+                                <span class="search-filter-border" aria-hidden="true"></span>
+                                <span class="search-filter-icon" aria-hidden="true">
+                                    <svg preserveAspectRatio="none" height="27" width="27" viewBox="4.8 4.56 14.832 15.408" fill="none">
+                                        <path d="M8.16 6.65002H15.83C16.47 6.65002 16.99 7.17002 16.99 7.81002V9.09002C16.99 9.56002 16.7 10.14 16.41 10.43L13.91 12.64C13.56 12.93 13.33 13.51 13.33 13.98V16.48C13.33 16.83 13.1 17.29 12.81 17.47L12 17.98C11.24 18.45 10.2 17.92 10.2 16.99V13.91C10.2 13.5 9.97 12.98 9.73 12.69L7.52 10.36C7.23 10.08 7 9.55002 7 9.20002V7.87002C7 7.17002 7.52 6.65002 8.16 6.65002Z" stroke="#d6d6e6" stroke-width="1" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+                                    </svg>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p class="student-status" id="studentStatus" role="status" aria-live="polite"></p>
+                <div class="table-wrap">
+                    <table>
+                        <thead><tr><th>Name</th><th>Roll number</th><th>Branch</th><th><span class="visually-hidden">Actions</span></th></tr></thead>
+                        <tbody id="studentList"></tbody>
+                    </table>
+                    <p class="empty-state" id="emptyState" hidden>No students match your search yet.</p>
+                </div>
+            </section>
+
+            <section class="dashboard-panel glass-panel" id="courses" aria-labelledby="courses-title">
+                <div class="panel-heading"><div><p class="eyebrow">LEARNING</p><h2 id="courses-title">Available courses</h2><p class="panel-subtitle">A sample of this term’s learning paths.</p></div></div>
+                <div class="course-grid">
+                    <article class="course-card"><span class="course-mark course-mark--blue">01</span><span><strong>B.Tech Computer Science</strong><small>Engineering · Undergraduate</small></span><span class="course-arrow" aria-hidden="true">↗</span></article>
+                    <article class="course-card"><span class="course-mark course-mark--red">02</span><span><strong>B.Tech Information Technology</strong><small>Engineering · Undergraduate</small></span><span class="course-arrow" aria-hidden="true">↗</span></article>
+                    <article class="course-card"><span class="course-mark course-mark--violet">03</span><span><strong>B.Tech Electronics</strong><small>Engineering · Undergraduate</small></span><span class="course-arrow" aria-hidden="true">↗</span></article>
+                </div>
+            </section>
+
+            <section class="dashboard-panel glass-panel" id="faculty" aria-labelledby="faculty-title">
+                <div class="panel-heading"><div><p class="eyebrow">PEOPLE</p><h2 id="faculty-title">Faculty & departments</h2><p class="panel-subtitle">A connected campus starts with its people.</p></div></div>
+                <div class="info-callout"><span class="callout-symbol" aria-hidden="true">✦</span><p><strong>80 faculty members across 10 departments.</strong><br>Department and faculty records are sample figures in this demo.</p></div>
+            </section>
+
+            <section class="dashboard-panel glass-panel" id="attendance" aria-labelledby="attendance-title">
+                <div class="panel-heading"><div><p class="eyebrow">CAMPUS PULSE</p><h2 id="attendance-title">Attendance overview</h2><p class="panel-subtitle">A sample snapshot of today’s campus activity.</p></div></div>
+                <div class="attendance-summary"><div><span class="attendance-ring"><strong>78<span>%</span></strong></span></div><div><p class="eyebrow">TODAY’S CHECK-IN</p><h3>Campus is in motion.</h3><p>This visual is illustrative and is not connected to attendance records.</p></div></div>
+            </section>
+
+            <footer class="dashboard-footer" id="contact"><span>UniSphere · University Management</span><span>Demo workspace · No real authentication</span></footer>
+        </main>
+
+        <div class="loader-overlay" id="loaderOverlay" aria-hidden="true" hidden>
+            <div class="loader-card glass-panel" role="status" aria-live="polite" aria-label="Loading student records">
+                <div class="ai-loader" aria-hidden="true">
+                    <span class="ai-loader-letter">G</span><span class="ai-loader-letter">e</span><span class="ai-loader-letter">n</span><span class="ai-loader-letter">e</span><span class="ai-loader-letter">r</span><span class="ai-loader-letter">a</span><span class="ai-loader-letter">t</span><span class="ai-loader-letter">i</span><span class="ai-loader-letter">n</span><span class="ai-loader-letter">g</span>
+                    <div class="ai-loader-orbit"></div>
+                </div>
+                <div class="hamster-loader" aria-label="Orange and tan hamster running in a metal wheel" role="img" hidden>
+                    <div class="hamster-loader__wheel"></div>
+                    <div class="hamster-loader__hamster">
+                        <div class="hamster-loader__body">
+                            <div class="hamster-loader__head">
+                                <div class="hamster-loader__ear"></div>
+                                <div class="hamster-loader__eye"></div>
+                                <div class="hamster-loader__nose"></div>
+                            </div>
+                            <div class="hamster-loader__limb hamster-loader__limb--fr"></div>
+                            <div class="hamster-loader__limb hamster-loader__limb--fl"></div>
+                            <div class="hamster-loader__limb hamster-loader__limb--br"></div>
+                            <div class="hamster-loader__limb hamster-loader__limb--bl"></div>
+                            <div class="hamster-loader__tail"></div>
+                        </div>
+                    </div>
+                    <div class="hamster-loader__spoke"></div>
+                </div>
+                <p id="loaderMessage">Connecting your campus view</p>
+                <span class="loader-caption">LOADING STUDENT RECORDS</span>
             </div>
-
-            <div class="card">
-                <h3>Departments</h3>
-                <h2>10</h2>
-            </div>
-        </section>
-
-        <section class="content" id="students">
-            <h2>Student Management</h2>
-
-            <input type="text" id="name"
-                placeholder="Enter Student Name">
-
-            <input type="text" id="roll"
-                placeholder="Enter Roll Number">
-
-            <input type="text" id="branch"
-                placeholder="Enter Branch">
-
-            <button id="addStudentButton">Add Student</button>
-
-            <input type="text" id="search"
-                placeholder="Search Student...">
-
-            <p id="studentStatus" role="status" aria-live="polite"></p>
-
-            <table>
-                <thead>
-                    <tr>
-                        <th>Name</th>
-                        <th>Roll Number</th>
-                        <th>Branch</th>
-                        <th>Action</th>
-                    </tr>
-                </thead>
-
-                <tbody id="studentList">
-                </tbody>
-            </table>
-        </section>
-
-        <section class="content" id="courses">
-            <h2>Available Courses</h2>
-            <p>B.Tech CSE</p>
-            <p>B.Tech IT</p>
-            <p>B.Tech ECE</p>
-            <p>B.Tech Mechanical</p>
-        </section>
-
-        <footer id="contact">
-            <p>© 2026 University Management System</p>
-        </footer>
-    </main>
+        </div>
+    </section>
 
     <script type="module" src="/script.js"></script>
 </body>
