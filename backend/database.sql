@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS university_db;
+
+USE university_db;
+
+CREATE TABLE IF NOT EXISTS students (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    roll_number VARCHAR(30) NOT NULL UNIQUE,
+    branch VARCHAR(50) NOT NULL
+);

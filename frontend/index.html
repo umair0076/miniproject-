@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>University</h2>
+        <p class="logo">Management System</p>
+
+        <a href="#">Dashboard</a>
+        <a href="#students">Students</a>
+        <a href="#courses">Courses</a>
+        <a href="#teachers">Teachers</a>
+        <a href="#attendance">Attendance</a>
+        <a href="#fees">Fees</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <main class="main">
+        <header>
+            <h1>University Dashboard</h1>
+            <p>Welcome to University Management System</p>
+        </header>
+
+        <section class="cards">
+            <div class="card">
+                <h3>Total Students</h3>
+                <h2 id="studentCount">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Teachers</h3>
+                <h2>80</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Courses</h3>
+                <h2>25</h2>
+            </div>
+
+            <div class="card">
+                <h3>Departments</h3>
+                <h2>10</h2>
+            </div>
+        </section>
+
+        <section class="content" id="students">
+            <h2>Student Management</h2>
+
+            <input type="text" id="name"
+                placeholder="Enter Student Name">
+
+            <input type="text" id="roll"
+                placeholder="Enter Roll Number">
+
+            <input type="text" id="branch"
+                placeholder="Enter Branch">
+
+            <button id="addStudentButton">Add Student</button>
+
+            <input type="text" id="search"
+                placeholder="Search Student...">
+
+            <p id="studentStatus" role="status" aria-live="polite"></p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Roll Number</th>
+                        <th>Branch</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="studentList">
+                </tbody>
+            </table>
+        </section>
+
+        <section class="content" id="courses">
+            <h2>Available Courses</h2>
+            <p>B.Tech CSE</p>
+            <p>B.Tech IT</p>
+            <p>B.Tech ECE</p>
+            <p>B.Tech Mechanical</p>
+        </section>
+
+        <footer id="contact">
+            <p>© 2026 University Management System</p>
+        </footer>
+    </main>
+
+    <script type="module" src="/script.js"></script>
+</body>
+</html>
